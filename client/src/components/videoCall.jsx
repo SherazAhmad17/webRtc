@@ -103,6 +103,8 @@ export default function VideoCall() {
     // Example Axios API call: Check room user count from Express REST endpoint
     try {
       const status = await fetchRoomStatus(roomId);
+      console.log("Room status:", status);
+      
       setRoomInfo(status);
     } catch (err) {
       console.error('Failed to fetch room status via Axios:', err);

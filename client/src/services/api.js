@@ -7,6 +7,8 @@ const api = axios.create({
 // Function to fetch status of a room via REST
 export const fetchRoomStatus = async (roomId) => {
   const response = await api.get(`/rooms/status/${roomId}`);
+  console.log("Room status response:", response.data);
+  
   return response.data;
 };
 
